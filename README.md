@@ -1,64 +1,69 @@
-# Hi, I'm Luckman Qasim 👋  
-**AI Specialist • Full-Stack Developer • Data Pipeline Specialist**
+# Hi, I'm Luckman Qasim 👋
 
-I build AI systems that bridge **LLMs**, **Computer Vision**, and **Engineering Workflows**—with a focus on **OCR**, **model validation**, and **high-volume scientific data pipelines**.  
-Currently based in St. John's, NL.
+**AI/ML Engineer — Document Intelligence, OCR & Knowledge-Graph Pipelines**
 
----
+I build systems that turn messy, unstructured documents — PDFs, scans, and legacy
+technical drawings — into clean, structured, machine-usable data. Focus on OCR,
+grounded RAG, knowledge graphs, and reliable extraction that doesn't hallucinate.
 
-## 🚀 What I’m Working On
+Based in St. John's, NL.
 
-- **Founding [VectorForge Labs](https://vectorforgelabs.com/):**  
-  Building AI-driven tools for environmental compliance automation.
+## 🔧 Featured Project
 
-- **AI Implementation at Genoa Design:**  
-  Acting as the technical bridge between enterprise engineering teams and external AI vendors; leading model QA, hallucination detection, and workflow integration.
+### 🏗️ [PlanLint](https://github.com/luckmanqasim/planlint) — a compliance linter that refuses to guess
+An open-source AEC compliance linter that checks architectural floor plans against
+building-code PDFs, built on a strict invariant: **no LLM ever decides compliance.**
+Vision/language models extract structure only; a pure-Python checker owns every
+verdict, grounded in geometry and printed text. Every result is a deterministic,
+auditable graph edge — unverifiable input returns `NEEDS_REVIEW`, never a fabricated pass.
+`FastAPI · Next.js · Neo4j · Computer Vision · VLMs · RAG · Python`
 
-- **Research & Publication:**  
-  Extending **ProS²Vi** (Protein Secondary Structure Visualization) following its 2025 publication in the *Computational and Structural Biotechnology Journal*.
+## 🚀 What I'm Working On
 
----
+- **Document-intelligence AI** at an enterprise engineering firm — production OCR,
+  knowledge-graph, and extraction pipelines over legacy technical documents.
+- **Open-source & writing** — building and writing about reliable, grounded document-AI systems.
+- **Research** — extending ProS²Vi following its 2025 publication in the
+  Computational and Structural Biotechnology Journal.
 
-## 🔧 Featured Projects
-
-### **🧠 OCR Fine-Tuning (TrOCR)**
-Boosted handwritten OCR accuracy from **<10% → >90%** using fine-tuned Microsoft TrOCR.  
-
-### **⚙️ High-Volume Protein Pipeline**
-Parallel data ingestion & preprocessing of **160,000+** PDB/mmCIF files, achieving **8× speed improvement**.
-
----
-
-## 📚 Publications & Datasets
+## 📚 Selected Work
 
 | Resource | Description |
-| :--- | :--- |
-| **[ProS²Vi](https://github.com/Alisaraie-Group/ProS2Vi)** | *Published Tool* – Python-based protein secondary structure visualization (featured in CSBJ). |
-| **[PDBpepDS](https://github.com/Alisaraie-Group/PDBpepDS)** | *Dataset* – Curated peptide descriptors extracted from the full RCSB repository. |
+|---|---|
+| [PlanLint](https://github.com/luckmanqasim/planlint) | Open-source AEC compliance linter — deterministic, grounded, auditable. |
+| [ProS²Vi](https://www.sciencedirect.com/science/article/pii/S2001037025000650) | Peer-reviewed protein-structure visualization tool (CSBJ / ScienceDirect). |
+| [PDBpepDS](https://github.com/Alisaraie-Group/PDBpepDS) | ML-ready peptide-descriptor dataset from the full RCSB repository. |
 
----
+**Highlights:** fine-tuned TrOCR lifting handwritten-document OCR from <10% → >90%;
+parallelized pipelines processing 160,000+ files at 8× speedup.
 
-## 🛠 Technical Stack
+## 🛠 Stack
 
-### **Core Languages**
+**Languages**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
 
-### **Frameworks & Infrastructure**
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat&logo=azure-devops&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+**AI / ML**
 
-### **AI & Data**
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat&logo=neo4j&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat&logo=onnx&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white)
+
+**Backend / Infra**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+
 
 ## 🔗 Connect With Me
 
