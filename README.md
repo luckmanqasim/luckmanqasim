@@ -31,7 +31,7 @@ auditable graph edge — unverifiable input returns `NEEDS_REVIEW`, never a fabr
 | Resource | Description |
 |---|---|
 | [PlanLint](https://github.com/luckmanqasim/planlint) | Open-source AEC compliance linter — deterministic, grounded, auditable. |
-| [ProS²Vi](https://www.sciencedirect.com/science/article/pii/S2001037025000650) | Peer-reviewed protein-structure visualization tool (CSBJ / ScienceDirect). |
+| [ProS²Vi](https://doi.org/10.1016/j.csbj.2025.02.038) | Peer-reviewed protein-structure visualization tool (CSBJ, 2025). |
 | [PDBpepDS](https://github.com/Alisaraie-Group/PDBpepDS) | ML-ready peptide-descriptor dataset from the full RCSB repository. |
 
 **Highlights:** fine-tuned TrOCR lifting handwritten-document OCR from <10% → >90%;
